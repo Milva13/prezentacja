@@ -1,0 +1,170 @@
+/*-- scss:defaults --*/
+
+// Motyw sklepu ze słodyczami - delikatne pastelowe kolory
+$body-bg: #fff9f9 !default;  // Bardzo delikatny róż
+$body-color: #5d4037 !default;  // Czekoladowy brąz
+$link-color: #e91e63 !default;  // Różowy karmel
+$selection-bg: #ffccbc !default;  // Jasny pomarańcz
+$presentation-heading-color: #d81b60 !default;  // Głęboki róż
+
+// Fonty - Cinzel Decorative dla tytułów
+$presentation-heading-font: 'Cinzel Decorative', serif !default;
+$font-family-sans-serif: "Computer Modern", serif !default;
+
+// Rozmiary nagłówków
+$h1-font-size: 2.2em !default;
+$h2-font-size: 1.8em !default;
+$h3-font-size: 1.4em !default;
+$h4-font-size: 1.1em !default;
+
+// Kolory dla bloków kodu
+$code-block-bg: #fff3e0 !default;  // Jasny pomarańczowy
+$code-block-border-color: #ffcc80 !default;
+$code-color: #bf360c !default;
+
+// Style dodatkowe
+$border-color: #ffcdd2 !default;
+$light-bg: #fff8e1 !default;
+
+/*-- scss:rules --*/
+
+// Tytuły slajdów - Cinzel Decorative
+.reveal h1,
+.reveal h2,
+.reveal h3,
+.reveal h4 {
+  font-family: $presentation-heading-font !important;
+  font-weight: bold !important;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.1) !important;
+  margin-bottom: 1.5rem !important;
+}
+
+// Specjalne stylowanie głównego tytułu na slajdzie tytułowym
+.title-slide h1 {
+  font-size: 3.5rem !important;
+  color: #c2185b !important;  // Głęboki róż
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.1) !important;
+  font-weight: 900 !important;
+  letter-spacing: 1px !important;
+}
+
+// Subtelny motyw słodyczy
+.reveal .slides {
+  background: linear-gradient(135deg, #fff9f9 0%, #fff3e0 100%) !important;
+}
+
+// Bloki z delikatnym cieniem i zaokrąglonymi rogami
+.reveal .slides section {
+  background-color: rgba(255, 255, 255, 0.9) !important;
+  padding: 30px !important;
+  border-radius: 15px !important;
+  box-shadow: 0 5px 15px rgba(255, 182, 193, 0.2) !important;
+  margin: 20px auto !important;
+  max-width: 90% !important;
+}
+
+// Bloki kodu z motywem słodyczy
+.reveal pre code {
+  background-color: $code-block-bg !important;
+  border-left: 5px solid #ff9800 !important;
+  border-radius: 10px !important;
+  padding: 1.2em !important;
+}
+
+// Linki z efektem hover
+.reveal a {
+  color: $link-color !important;
+  text-decoration: none !important;
+  border-bottom: 2px dotted #ff9800 !important;
+  transition: all 0.3s ease !important;
+  
+  &:hover {
+    color: #ad1457 !important;
+    border-bottom: 2px solid #ff9800 !important;
+  }
+}
+
+// Listy z cukierkowymi punktami
+.reveal ul li::marker {
+  color: #ff9800 !important;
+}
+
+.reveal ol li::marker {
+  color: #ff9800 !important;
+  font-weight: bold !important;
+}
+
+// Pasek postępu w kolorach motywu
+.reveal .progress {
+  background: rgba(255, 204, 188, 0.2) !important;
+  color: #ff9800 !important;
+  height: 3px !important;
+}
+
+// Przyciski nawigacji
+.reveal .controls {
+  color: #ff9800 !important;
+}
+
+// Ramki wokół obrazów
+.reveal img {
+  border: 3px solid #ffccbc !important;
+  border-radius: 10px !important;
+  padding: 5px !important;
+  background-color: white !important;
+  box-shadow: 0 4px 8px rgba(255, 152, 0, 0.2) !important;
+}
+
+// Tabele z akcentem słodyczy
+.reveal table {
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  border-radius: 10px !important;
+  overflow: hidden !important;
+  box-shadow: 0 4px 8px rgba(255, 152, 0, 0.1) !important;
+  
+  th {
+    background-color: #ffecb3 !important;
+    color: #5d4037 !important;
+    font-weight: bold !important;
+  }
+  
+  td {
+    background-color: #fff8e1 !important;
+  }
+  
+  tr:hover td {
+    background-color: #ffecb3 !important;
+  }
+}
+
+// Nagłówki sekcji z tłem
+.sectionhead {
+  background: linear-gradient(90deg, #ffecb3, #ffccbc) !important;
+  color: #5d4037 !important;
+  padding: 10px 20px !important;
+  border-radius: 25px !important;
+  border: none !important;
+}
+
+// Styl dla cytatów
+blockquote {
+  border-left: 5px solid #ff9800 !important;
+  background-color: #fff3e0 !important;
+  padding: 20px !important;
+  border-radius: 0 10px 10px 0 !important;
+  font-style: italic !important;
+  color: #5d4037 !important;
+}
+
+// Responsywność
+@media (max-width: 768px) {
+  .reveal .slides section {
+    padding: 15px !important;
+    margin: 10px auto !important;
+  }
+  
+  .title-slide h1 {
+    font-size: 2.5rem !important;
+  }
+}

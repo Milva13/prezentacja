@@ -1,0 +1,71 @@
+---
+title: "Prezentacja ćwiczenia 9"
+author: "Aleksandra Mazurek"
+format: 
+  revealjs:
+    theme: [default, style/theme.scss]
+    css: style/theme.css
+    smaller: true
+bibliography: references.bib
+execute:
+  echo: true
+engine: knitr
+editor: visual
+---
+
+## Słodycze, czyli cukierki, ciastka i nie tylko..
+
+![Cukierki i lizaki, fot. shutterstock](images/cukierki_lizaki.jpg)
+
+
+## Trochę informacji
+
+When you click the **Render** button a document will be generated that includes:
+
+-   Content authored with markdown
+-   Output from executable code
+
+## Chcę schudnąć, czy muszę zrezygnować z jedzenia słodkości?
+
+::: callout-tip
+##### Dobre zasady
+
+Jeśli lubisz słodycze a boisz się, żę przytyjesz, możesz zacząć jeść słodycze niskokaloryczne!
+:::
+
+Przeczytaj więcej na stronie: [maczfit.pl](https://www.maczfit.pl/blog/niskokaloryczne-slodycze-ktore-mozna-jesc-na-diecie/?srsltid=AfmBOoqQ8gR47sFIyAWKFq0xopxyv-RHF8ixwIUgX3_peBMHGdm9kdRx).
+
+
+## Code
+
+When you click the **Render** button a presentation will be generated that includes both content and the output of embedded code. You can embed code like this:
+
+```{r}
+1 + 1
+```
+
+## Strony z których czerpałam wiedzę
+
+oraz kilka grafik
+
+[ekologia](https://www.ekologia.pl/styl-zycia/slodycze-%E2%80%92-wlasciwosci-sklad-i-rodzaje-slodyczy/)
+
+[maczfit.pl](https://www.maczfit.pl/blog/niskokaloryczne-slodycze-ktore-mozna-jesc-na-diecie/?srsltid=AfmBOoqQ8gR47sFIyAWKFq0xopxyv-RHF8ixwIUgX3_peBMHGdm9kdRx)
+
+[ciasta domowe](https://jacekplacek.com.pl/krotka-historia-cukiernictwa-jak-slodycze-ewoluowaly-przez-wieki/?srsltid=AfmBOopIaTTrLI-gXGW1dPd9DCfmN3L8lRnn77r0zHueLcedrok7GKQe)
+
+
+(https://github.com/Milva13/prezentacja.git)
+
+## Z drobną pomocą...
+
+Korzystałam z agentów AI do sformatowania mojego motywu (kolory oraz ramka biała z zaokrąglonymi rogami). Wykorzystałam gemini oraz deepseek.
+
+::: callout-tip
+Google Gemini:bezpłatny pakiet AI Pro dla studentów.
+Bezpłatnie przez rok. Uzyskaj większy dostęp do naszego najbardziej precyzyjnego modelu Gemini 3 Pro, nielimitowane przesyłanie obrazów, profesjonalne generowanie obrazów, spersonalizowane quizy i zaawansowane narzędzia do nauki, takie jak NotebookLM, a także 2 TB pamięci. Oferta jest ważna do 9 grudnia 2025.
+:::
+
+Dzisiaj jest ostatni dzień!
+
+Kliknij i zobacz! [gemini dla studentów](https://gemini.google/pl/students/?hl=pl).
